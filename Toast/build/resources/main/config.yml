@@ -1,0 +1,12 @@
+toasts:
+  interval: 60   # saniye
+  messages:
+    - title: "DUYURU!"
+      description: "Sunucuda etkinlik başladı!"
+      icon: BELL
+    - title: "HATIRLATMA"
+      description: "Discorda katılmayı unutma!"
+      icon: PAPER
+    - title: "ETKİNLİK"
+      description: "Yarın 20:00'de PvP turnuvası!"
+      icon: DIAMOND_SWORD

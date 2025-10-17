@@ -1,0 +1,13 @@
+name: Toast
+main: org.bnjrKemal.toast.Toast
+version: 1.0
+api-version: 1.21
+commands:
+  toastreload:
+    description: Configi yeniden yükler
+    usage: /toastreload
+    permission: toast.reload
+  toastnow:
+    description: Belirli oyuncuya anında toast gönderir
+    usage: /toastnow <oyuncu> <title> <desc> [icon]
+    permission: toast.now
